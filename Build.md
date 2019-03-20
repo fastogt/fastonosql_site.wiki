@@ -15,3 +15,7 @@ Create config files:
 -------------
 `nano config/database.js`<br>
 `nano config/settings.js`<br>
+
+Start service:
+-------------
+`nodejs server.js`<br>
